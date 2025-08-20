@@ -1,0 +1,27 @@
+cd terraform-aws-vpc
+cat > .gitignore << 'EOF'
+# Terraform
+.terraform/
+.terraform.tfstate.lock.info
+terraform.tfstate
+terraform.tfstate.backup
+crash.log
+crash.*.log
+
+# Sensitive vars (don’t commit secrets)
+*.tfvars
+*.tfvars.json
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# OS/editor junk
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+EOF
